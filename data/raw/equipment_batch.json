@@ -1,0 +1,23 @@
+{
+    "batch_id": "B001",
+    "equipment": [
+        {
+            "drive_id": "D011",
+            "floor": "A01",
+            "status": "Faulted",
+            "downtime_minutes": 45
+        },
+        {
+            "drive_id": "D012",
+            "floor": "A02",
+            "status": "Operational",
+            "downtime_minutes": 0
+        },
+        {
+            "drive_id": "D013",
+            "floor": "A03",
+            "status": "Maintenance",
+            "downtime_minutes": 90
+        }
+    ]
+}
