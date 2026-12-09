@@ -1,0 +1,9 @@
+drive_id,floor,status,downtime_minutes
+D001,A01,Operational,0
+D002,A01,Faulted,35
+D003,A02,Operational,0
+D004,A02,Faulted,52
+D005,A02,Operational,0
+D006,A01,Maintenance,120
+D007,A03,Operational,0
+D008,A03,Faulted,45
